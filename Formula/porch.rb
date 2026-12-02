@@ -7,25 +7,25 @@ class Porch < Formula
   desc "Stable named URLs for local dev servers, across your machines"
   homepage "https://github.com/akshitkrnagpal/porch"
   license "MIT"
-  version "0.7.0"
+  version "0.8.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.7.0/porch-0.7.0-aarch64-apple-darwin.tar.gz"
-      sha256 "dc4826ac6397355e21a07e6bea54206cf93d89ad326a5887547190331b352e14"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-aarch64-apple-darwin.tar.gz"
+      sha256 "99a86f643a9b9af7d1c564fe4691d59033c2a22244917eb5929fbb93745631e2"
     elsif Hardware::CPU.intel?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.7.0/porch-0.7.0-x86_64-apple-darwin.tar.gz"
-      sha256 "acd305df3f50e883996154d65f9d63c0c8d0c5acc8531d9d17d373b61642ae88"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-x86_64-apple-darwin.tar.gz"
+      sha256 "440a0ced88862f77af509e2f2f92eb98ac0eef643f03c75b55c4132e71e9dc09"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.7.0/porch-0.7.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "2399fc86a6a4abb548dc7d4c0601e94a626ed8ba40c2ce59c09fd0acec2353fe"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "86597ed2bc6848ef0052a5336d5f004663248ecd4e580579a27097bd7d2f4aeb"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.7.0/porch-0.7.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "381c0f6e2872409c792080378633392b9ee26cf8dbe0c19d9efc2ea62ccee2f3"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "2bf029e538123150f0d87e496aeee1df3669651aeef18c20753dc89de11b4f0b"
     end
   end
 
