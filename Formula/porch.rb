@@ -7,25 +7,25 @@ class Porch < Formula
   desc "Stable named URLs for local dev servers, across your machines"
   homepage "https://github.com/akshitkrnagpal/porch"
   license "MIT"
-  version "0.8.0"
+  version "0.9.0"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-aarch64-apple-darwin.tar.gz"
-      sha256 "99a86f643a9b9af7d1c564fe4691d59033c2a22244917eb5929fbb93745631e2"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.9.0/porch-0.9.0-aarch64-apple-darwin.tar.gz"
+      sha256 "0cc79cb64b37e0f65e7e6b931845e3f03fb16ca928c8f89371a9b8ce9e54d6bf"
     elsif Hardware::CPU.intel?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-x86_64-apple-darwin.tar.gz"
-      sha256 "440a0ced88862f77af509e2f2f92eb98ac0eef643f03c75b55c4132e71e9dc09"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.9.0/porch-0.9.0-x86_64-apple-darwin.tar.gz"
+      sha256 "aa125fbd84a7b9f956a3b71745d492c9a3a416a861491519fdedce0316c2cb3f"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "86597ed2bc6848ef0052a5336d5f004663248ecd4e580579a27097bd7d2f4aeb"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.9.0/porch-0.9.0-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "e1761dd8818b11eec1df843e6ef62e5c297131c9822406ac7dda10f7f0c865b6"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.8.0/porch-0.8.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "2bf029e538123150f0d87e496aeee1df3669651aeef18c20753dc89de11b4f0b"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.9.0/porch-0.9.0-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "be4bc0816d2ef0159642581b8af36f246089c3f441bee67b1613d843f9859cd0"
     end
   end
 
