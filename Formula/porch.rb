@@ -7,25 +7,25 @@ class Porch < Formula
   desc "Stable named URLs for local dev servers, across your machines"
   homepage "https://github.com/akshitkrnagpal/porch"
   license "MIT"
-  version "0.12.0"
+  version "0.12.1"
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.0/porch-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "36434069eeb20bb7f7865ad1ca8eabe4a62ff1c67cbbc457353d8bb8cd9a7a78"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.1/porch-0.12.1-aarch64-apple-darwin.tar.gz"
+      sha256 "d6a4207057c81906c9b331a80f34cfc893c0283eba77ea0f2f7ddec17e916a15"
     elsif Hardware::CPU.intel?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.0/porch-0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "6c74017661d70abb433e384c553b02640fa82ad9b2874d65309e7c4675b7d138"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.1/porch-0.12.1-x86_64-apple-darwin.tar.gz"
+      sha256 "98d8708abdb568b0f70236adf65e81731a750337b6162379880a161353021b49"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.0/porch-0.12.0-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "0bbd98bab843ab55a9ea92975f4b7b92892109fe17f4a6b46d21afbc6761af16"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.1/porch-0.12.1-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "46fe8d6e0726b9620bd009320c88a5c5066e44eb9e077badac8b8b9eb99bc7b6"
     elsif Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.0/porch-0.12.0-aarch64-unknown-linux-musl.tar.gz"
-      sha256 "ce27eefb4dca043b46a0db5ea0b5728255acde2292095d9128ef28848233db39"
+      url "https://github.com/akshitkrnagpal/porch/releases/download/v0.12.1/porch-0.12.1-aarch64-unknown-linux-musl.tar.gz"
+      sha256 "554df1299f4b6ad6e6dbcac0ef282519cdc18a0347b0b8b3f831813c5a544074"
     end
   end
 
