@@ -1,8 +1,8 @@
 # frozen_string_literal: true
 
 cask "portlessbar" do
-  version "0.4.1"
-  sha256 "44fc9b8d75d47a098ea17c61f5a441cca9cbbbede4627b42862fb17f7a02066f"
+  version "0.4.2"
+  sha256 "e5cbde3e52d1ee31169a790ff1b8d3cded0e97be7875883be44a1dec0a2f2d71"
 
   url "https://github.com/akshitkrnagpal/portlessbar/releases/download/v#{version}/PortlessBar-#{version}-universal.zip"
   name "PortlessBar"
